@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/Tuba1809/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Tuba1809/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Tuba1809/LeetCode/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/Tuba1809/LeetCode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Tuba1809/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/Tuba1809/LeetCode/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2460-apply-operations-to-an-array](https://github.com/Tuba1809/LeetCode/tree/master/2460-apply-operations-to-an-array) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1496-path-crossing](https://github.com/Tuba1809/LeetCode/tree/master/1496-path-crossing) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Tuba1809/LeetCode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Tuba1809/LeetCode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/Tuba1809/LeetCode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/Tuba1809/LeetCode/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Tuba1809/LeetCode/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/Tuba1809/LeetCode/tree/master/2337-move-pieces-to-obtain-a-string) |
