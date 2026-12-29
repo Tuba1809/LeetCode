@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Tuba1809/LeetCode/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3160-find-the-number-of-distinct-colors-among-the-balls](https://github.com/Tuba1809/LeetCode/tree/master/3160-find-the-number-of-distinct-colors-among-the-balls) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/Tuba1809/LeetCode/tree/master/3223-minimum-length-of-string-after-operations) |
+| [3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/Tuba1809/LeetCode/tree/master/3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/Tuba1809/LeetCode/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3371-identify-the-largest-outlier-in-an-array](https://github.com/Tuba1809/LeetCode/tree/master/3371-identify-the-largest-outlier-in-an-array) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Tuba1809/LeetCode/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Tuba1809/LeetCode/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3174-clear-digits](https://github.com/Tuba1809/LeetCode/tree/master/3174-clear-digits) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/Tuba1809/LeetCode/tree/master/3223-minimum-length-of-string-after-operations) |
+| [3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/Tuba1809/LeetCode/tree/master/3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/Tuba1809/LeetCode/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Tuba1809/LeetCode/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
 ## Counting Sort
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/Tuba1809/LeetCode/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [2982-find-longest-special-substring-that-occurs-thrice-ii](https://github.com/Tuba1809/LeetCode/tree/master/2982-find-longest-special-substring-that-occurs-thrice-ii) |
 | [3208-alternating-groups-ii](https://github.com/Tuba1809/LeetCode/tree/master/3208-alternating-groups-ii) |
+| [3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/Tuba1809/LeetCode/tree/master/3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 ## Prefix Sum
 |  |
 | ------- |
